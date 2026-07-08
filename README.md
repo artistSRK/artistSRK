@@ -1,6 +1,75 @@
 ## Hi there 👋
 
-<!--
+<h1 align="center">Hi 👋, I'm Saiful Raza Khan</h1>
+
+<h3 align="center">Computer Science Undergraduate | AI & Machine Learning Enthusiast | Python Developer</h3>
+
+---
+
+## 🚀 About Me
+
+- 🎓 Final-year B.Tech Computer Science Engineering student
+- 🤖 Passionate about Artificial Intelligence & Machine Learning
+- 🐍 Building intelligent applications using Python
+- 🌱 Currently exploring Deep Learning, Generative AI and Data Analytics
+- 💡 I enjoy solving real-world problems through technology
+
+---
+
+## 🛠️ Tech Stack
+
+**Languages**
+- Python
+- C++
+- SQL
+- JavaScript
+- HTML
+- CSS
+
+**AI & Data**
+- Machine Learning
+- Data Analytics
+- Pandas
+- NumPy
+- Scikit-learn
+
+**Tools**
+- Git
+- GitHub
+- VS Code
+- Jupyter Notebook
+- Canva
+
+---
+
+## 📌 Featured Projects
+
+🌾 **AgriSmartAI**
+> An AI-powered smart agriculture assistant that helps farmers with fertilizer recommendations, crop guidance, and intelligent agricultural insights.
+
+More exciting AI projects coming soon...
+
+---
+
+## 📜 Certifications
+
+- IBM Machine Learning with Python
+- Information Technology Specialist – Artificial Intelligence (Certiport)
+- Google GenAI Study Jam
+- Tata GenAI Powered Data Analytics Job Simulation
+- Deloitte Data Analytics Job Simulation
+- Deloitte Cyber Job Simulation
+
+---
+
+## 📫 Connect With Me
+
+- 💼 LinkedIn: *(Add your LinkedIn URL)*
+- 📧 Email: *(Your professional email)*
+
+---
+
+⭐ *"Learning by building real-world AI applications."*<!--
 **artistSRK/artistSRK** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
 Here are some ideas to get you started:
