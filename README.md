@@ -64,8 +64,8 @@ More exciting AI projects coming soon...
 
 ## 📫 Connect With Me
 
-- 💼 LinkedIn: *(Add your LinkedIn URL)*
-- 📧 Email: *(Your professional email)*
+- 💼 LinkedIn:(https://www.linkedin.com/in/saiful-raza-khan-66662019b/)
+- 📧 Email:mrsaifulkhan108@gmail.com
 
 ---
 
